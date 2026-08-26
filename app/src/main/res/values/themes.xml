@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style
+        name="Theme.KacYasindayim"
+        parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style
+        name="Theme.KacYasindayim.Starting"
+        parent="Theme.SplashScreen">
+
+        <item name="windowSplashScreenBackground">#FFF9FF</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.KacYasindayim</item>
+    </style>
+
+</resources>
